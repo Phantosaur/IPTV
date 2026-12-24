@@ -419,8 +419,6 @@ http://45.145.32.13:20440/sony_turbo/index.m3u8?token=test
 http://45.145.32.13:20440/muz_tv/index.m3u8?token=test
 #EXTINF:-1 group-title="Музыкальные",Mcm top
 http://45.145.32.13:20440/mcm_top/index.m3u8?token=test
-#EXTINF:-1 group-title="Музыкальные",Bridge TV
-http://45.145.32.13:20440/bridge_tv/index.m3u8?token=test
 #EXTINF:-1 group-title="Развлекательные",Mezzo
 http://45.145.32.13:20440/mezzo/index.m3u8?token=test
 #EXTINF:-1 group-title="Развлекательные",Mezzo Live
@@ -1423,8 +1421,6 @@ http://95.66.188.74/Usadba/mono.m3u8
 http://95.66.188.74/Juvelirochka/mono.m3u8
 #EXTINF:-1 group-title="Эфирные", Звезда
 http://95.66.188.74/Zvezda/mono.m3u8
-#EXTINF:-1 group-title="Музыкальные", Bridge TV
-http://95.66.188.74/BridgeTV/mono.m3u8
 #EXTINF:-1 group-title="Музыкальные", Шансон ТВ
 http://95.66.188.74/Shanson_TV/mono.m3u8
 #EXTINF:-1 group-title="Детские", Рыжий
@@ -2474,42 +2470,40 @@ http://158.101.222.193:88/georgia_play.php?id=black
 http://95.66.188.74/.black/index.m3u8
 
 #EXTINF:-1 group-title="Музыкальные",Bridge TV
-http://31.148.48.15:80/Bridge_TV/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",Bridge TV
-http://95.66.188.74/BridgeTV/index.m3u8
-
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-tv-hd/index.m3u8
 
 #EXTINF:-1 group-title="Музыкальные",Bridge TV Classic
-http://178.212.71.253:8000/play/135/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",Bridge TV Classic
-http://31.148.48.15:80/Bridge_TV_Classic/index.m3u8
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-classic-hd/index.m3u8
 
 #EXTINF:-1 group-title="Музыкальные",Bridge TV Hits
-http://178.212.71.253:8000/play/134/index.m3u8
-
-#EXTINF:-1 group-title="Музыкальные",Bridge TV Hits
-http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridgemedia-hits-hd/index.m3u8
 
 #EXTINF:-1 group-title="Музыкальные",Bridge TV Rock
-http://178.212.71.253:8000/play/101/index.m3u8
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-rock/index.m3u8
 
 #EXTINF:-1 group-title="Музыкальные",Bridge TV Русский Хит
-http://193.25.8.59:8000/rusong
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-rus-hit-hd/index.m3u8
 
 #EXTINF:-1  group-title="Музыкальные",Bridge TV Фрэш
-http://178.212.71.253:8000/play/101/index.m3u8
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-newfresh/index.m3u8
 
+#EXTINF:-1 group-title="Музыкальные",Bridge TV Шлягер
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-rus-hit-hd/index.m3u8
 
-#EXTINF:-1 group-title="Музыкальные",Bridge TV Шлягер
-http://178.212.71.253:8000/play/142/index.m3u8
-#EXTINF:-1 group-title="Музыкальные",Bridge TV Шлягер
-http://193.25.8.59:8000/mtv
-#EXTINF:-1 group-title="Музыкальные",Bridge TV Шлягер
-http://193.25.8.59:8000/mtv
+#EXTINF:-1 group-title="Музыкальные",Bridge TV Deluxe
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-hd/index.m3u8
 
 #EXTINF:-1 group-title="Музыкальные",Bridge TV Этно
-http://178.212.71.253:8000/play/65/index.m3u8
-
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d3e81d78600017e02c3/720p.m3u8
 
 #EXTINF:-1 group-title="Эфирные",CGTN Русский
 https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
